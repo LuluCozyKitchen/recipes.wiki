@@ -1,1 +1,2 @@
-Welcome to the recipes wiki!
+- [厨房用具](https://github.com/LuluCozyKitchen/recipes/wiki/%E5%8E%A8%E6%88%BF%E7%94%A8%E5%85%B7)
+- [常见问题](https://github.com/LuluCozyKitchen/recipes/wiki/FAQ)
